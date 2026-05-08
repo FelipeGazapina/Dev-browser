@@ -1,0 +1,21 @@
+.DS_Store
+
+# Rust
+/target/
+**/*.rs.bk
+
+# Node/local runtime
+/node_modules/
+/.tmp/
+/.devbrowser/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,3808 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "r0MD9",
+      "x": 0,
+      "y": 0,
+      "name": "DevBrowser Landing",
+      "clip": true,
+      "width": 1440,
+      "height": 1024,
+      "fill": "$bg",
+      "layout": "vertical",
+      "gap": 24,
+      "padding": [
+        28,
+        40,
+        32,
+        40
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "qC3LY",
+          "name": "Top navigation",
+          "width": "fill_container",
+          "height": 54,
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BA00x",
+              "name": "Brand",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nIEq5",
+                  "name": "Rust speed mark",
+                  "width": 28,
+                  "height": 28,
+                  "fill": "$accent",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nJOZn",
+                      "name": "logoText",
+                      "fill": "#160B06",
+                      "content": "D",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 15,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "mHWLy",
+                  "name": "brandName",
+                  "fill": "$text",
+                  "content": "DevBrowser",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 18,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HOcQh",
+              "name": "Navigation links",
+              "gap": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "I6Sj8",
+                  "name": "navSpeed",
+                  "fill": "$muted",
+                  "content": "Speed",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "V6kfq",
+                  "name": "navIsolation",
+                  "fill": "$muted",
+                  "content": "Isolation",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "NLwvd",
+                  "name": "navWorkflows",
+                  "fill": "$muted",
+                  "content": "Workflows",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Fg4Bh",
+              "name": "Navigation actions",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "GxHQ6",
+                  "name": "gitIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "github",
+                  "iconFontFamily": "lucide",
+                  "fill": "$muted"
+                },
+                {
+                  "id": "WlrLf",
+                  "type": "ref",
+                  "ref": "XzNlp",
+                  "name": "navButton"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oNPkF",
+          "name": "Hero and product demo",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 34,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "SREHq",
+              "name": "Hero copy",
+              "width": 520,
+              "layout": "vertical",
+              "gap": 22,
+              "children": [
+                {
+                  "id": "wIvVL",
+                  "type": "ref",
+                  "ref": "h5mod",
+                  "name": "eyebrow",
+                  "descendants": {
+                    "bdDhY": {
+                      "fill": "$accent"
+                    },
+                    "OPCBw": {
+                      "content": "RUST DEV BROWSER"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "z1lYYh",
+                  "name": "headline",
+                  "fill": "$text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "A browser built for dev-state testing.",
+                  "lineHeight": 0.98,
+                  "fontFamily": "$font-sans",
+                  "fontSize": 58,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "BEGyA",
+                  "name": "body",
+                  "fill": "$muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Launch unlimited anonymous, no-cache windows with Cmd+N+A. Each window is isolated, disposable, and ready for another account, tenant, or platform state.",
+                  "lineHeight": 1.42,
+                  "fontFamily": "$font-sans",
+                  "fontSize": 18
+                },
+                {
+                  "type": "frame",
+                  "id": "PBBe1",
+                  "name": "Hero actions",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "WFa68",
+                      "type": "ref",
+                      "ref": "XzNlp",
+                      "name": "heroPrimary"
+                    },
+                    {
+                      "id": "HTtOF",
+                      "type": "ref",
+                      "ref": "TwQG8",
+                      "name": "heroSecondary"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CLSoE",
+                  "name": "Shortcut command panel",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000066",
+                    "offset": {
+                      "x": 0,
+                      "y": 16
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N5lML0",
+                      "name": "Shortcut header",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "D1JuKb",
+                          "name": "shortcutLabel",
+                          "fill": "$text",
+                          "content": "New anonymous no-cache window",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "id": "t685Jx",
+                          "type": "ref",
+                          "ref": "h5mod",
+                          "name": "shortcutBadge",
+                          "descendants": {
+                            "OPCBw": {
+                              "content": "NO CACHE"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FtJp5",
+                      "name": "Keyboard shortcut",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "k8CnZA",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "name": "cmdKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "⌘"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "JTCqY",
+                          "name": "orText",
+                          "fill": "$muted",
+                          "content": "/",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "id": "tjLFF",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "width": 68,
+                          "name": "ctrlKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "Ctrl"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "b6ZHcG",
+                          "name": "plusOne",
+                          "fill": "$muted",
+                          "content": "+",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "id": "kJHj2",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "name": "nKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "N"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "DAcKW",
+                          "name": "plusTwo",
+                          "fill": "$muted",
+                          "content": "+",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "id": "fHyDA",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "name": "aKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "A"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZnBHn",
+                      "name": "shortcutDetail",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Fresh cookies. Empty cache. Separate session. Instant launch.",
+                      "lineHeight": 1.35,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WsaDc",
+              "name": "Product mockup column",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uUvDi",
+                  "name": "DevBrowser product mockup",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 704,
+                  "fill": "$surface",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000099",
+                    "offset": {
+                      "x": 0,
+                      "y": 24
+                    },
+                    "blur": 48
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T0Zqg",
+                      "name": "Browser toolbar",
+                      "width": "fill_container",
+                      "height": 62,
+                      "fill": "#15191C",
+                      "stroke": {
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$border"
+                      },
+                      "gap": 14,
+                      "padding": [
+                        0,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "HRb86",
+                          "name": "Window controls",
+                          "gap": 7,
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "YdNB0",
+                              "name": "dotClose",
+                              "fill": "#FF5F57",
+                              "width": 11,
+                              "height": 11
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "FcqJM",
+                              "name": "dotMin",
+                              "fill": "#FEBB2E",
+                              "width": 11,
+                              "height": 11
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "tRiMX",
+                              "name": "dotMax",
+                              "fill": "#28C840",
+                              "width": 11,
+                              "height": 11
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fOEvy",
+                          "name": "URL field",
+                          "width": "fill_container",
+                          "height": 38,
+                          "fill": "#0D0F11",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "m0ALG",
+                              "name": "lockIcon",
+                              "width": 15,
+                              "height": 15,
+                              "iconFontName": "lock",
+                              "iconFontFamily": "lucide",
+                              "fill": "$success"
+                            },
+                            {
+                              "type": "text",
+                              "id": "woH2D",
+                              "name": "urlText",
+                              "fill": "$muted",
+                              "content": "isolated://account-a.clean",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "d17qx",
+                          "type": "ref",
+                          "ref": "h5mod",
+                          "name": "toolbarBadge",
+                          "descendants": {
+                            "bdDhY": {
+                              "fill": "$accent"
+                            },
+                            "OPCBw": {
+                              "content": "ANON + NO CACHE"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xkXXa",
+                      "name": "Session tab strip",
+                      "width": "fill_container",
+                      "height": 54,
+                      "fill": "#111416",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oCG2F",
+                          "name": "Tab Account A",
+                          "width": "fill_container",
+                          "height": 36,
+                          "fill": "$surface-2",
+                          "cornerRadius": 8,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "J0AxP",
+                              "name": "tabOneIcon",
+                              "fill": "$success",
+                              "width": 8,
+                              "height": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "NnVxx",
+                              "name": "tabOneText",
+                              "fill": "$text",
+                              "content": "Account A",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 13,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CJQ8Y",
+                          "name": "Tab Account B",
+                          "width": "fill_container",
+                          "height": 36,
+                          "fill": "#171B1E",
+                          "cornerRadius": 8,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "hDg7l",
+                              "name": "tabTwoIcon",
+                              "fill": "$accent",
+                              "width": 8,
+                              "height": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "ooVrZ",
+                              "name": "tabTwoText",
+                              "fill": "$muted",
+                              "content": "Account B",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 13,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ah6LY",
+                          "name": "Tab Staging tenant",
+                          "width": "fill_container",
+                          "height": 36,
+                          "fill": "#171B1E",
+                          "cornerRadius": 8,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "pNnVO",
+                              "name": "tabThreeIcon",
+                              "fill": "$warning",
+                              "width": 8,
+                              "height": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "aLgVT",
+                              "name": "tabThreeText",
+                              "fill": "$muted",
+                              "content": "Staging tenant",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 13,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WAoYj",
+                          "name": "New anonymous window button",
+                          "width": 38,
+                          "height": 36,
+                          "fill": "#0D0F11",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "FBWFg",
+                              "name": "newTabIcon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "plus",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ORLCR",
+                      "name": "Browser workspace",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#0F1214",
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Y4Mru",
+                          "name": "Isolation sidebar",
+                          "width": 218,
+                          "height": "fill_container",
+                          "fill": "#14181B",
+                          "cornerRadius": 12,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 14,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "duyFt",
+                              "name": "sideTitle",
+                              "fill": "$text",
+                              "content": "Session states",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 15,
+                              "fontWeight": "800"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hhTyl",
+                              "name": "sideCopy",
+                              "fill": "$muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Each anonymous window starts without shared cookies, cache, or login residue.",
+                              "lineHeight": 1.35,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "id": "A2vEdT",
+                              "type": "ref",
+                              "ref": "h5mod",
+                              "name": "sideBadgeOne",
+                              "descendants": {
+                                "OPCBw": {
+                                  "content": "Isolated"
+                                }
+                              }
+                            },
+                            {
+                              "id": "KCdHO",
+                              "type": "ref",
+                              "ref": "h5mod",
+                              "name": "sideBadgeTwo",
+                              "descendants": {
+                                "bdDhY": {
+                                  "fill": "$accent"
+                                },
+                                "OPCBw": {
+                                  "content": "Disposable"
+                                }
+                              }
+                            },
+                            {
+                              "id": "q52tB2",
+                              "type": "ref",
+                              "ref": "h5mod",
+                              "name": "sideBadgeThree",
+                              "descendants": {
+                                "bdDhY": {
+                                  "fill": "$warning"
+                                },
+                                "OPCBw": {
+                                  "fill": "$warning",
+                                  "content": "No residue"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oi4AT",
+                          "name": "Parallel test area",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ePvtg",
+                              "name": "Proof chips",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "id": "vAKlD",
+                                  "type": "ref",
+                                  "ref": "j0GLUy",
+                                  "name": "chipRust",
+                                  "descendants": {
+                                    "TVNmx": {
+                                      "content": "Rust core"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "FKxUm",
+                                  "type": "ref",
+                                  "ref": "j0GLUy",
+                                  "name": "chipCache",
+                                  "descendants": {
+                                    "N8F1c0": {
+                                      "iconFontName": "database",
+                                      "fill": "$success"
+                                    },
+                                    "TVNmx": {
+                                      "content": "No shared cache"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "zY5KR",
+                                  "type": "ref",
+                                  "ref": "j0GLUy",
+                                  "name": "chipWindows",
+                                  "descendants": {
+                                    "N8F1c0": {
+                                      "iconFontName": "layers",
+                                      "fill": "$warning"
+                                    },
+                                    "TVNmx": {
+                                      "content": "Unlimited isolated windows"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qDjd7",
+                              "name": "Parallel anonymous sessions",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "layout": "vertical",
+                              "gap": 14,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "hTC3K",
+                                  "name": "Session cards row",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "gap": 14,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "yzoUE",
+                                      "name": "Account A session",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "fill": "$surface",
+                                      "cornerRadius": 12,
+                                      "stroke": {
+                                        "thickness": 1,
+                                        "fill": "#315C4D"
+                                      },
+                                      "layout": "vertical",
+                                      "gap": 12,
+                                      "padding": 16,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "DmCsC",
+                                          "name": "cardATitle",
+                                          "fill": "$text",
+                                          "content": "Account A",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 20,
+                                          "fontWeight": "800"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "SHihs",
+                                          "name": "cardAUrl",
+                                          "fill": "$muted",
+                                          "content": "app.local/user/a",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal"
+                                        },
+                                        {
+                                          "id": "o9RHal",
+                                          "type": "ref",
+                                          "ref": "h5mod",
+                                          "name": "cardABadge",
+                                          "descendants": {
+                                            "OPCBw": {
+                                              "content": "Clean cookies"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "w3esq",
+                                      "name": "Account B session",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "fill": "$surface",
+                                      "cornerRadius": 12,
+                                      "stroke": {
+                                        "thickness": 1,
+                                        "fill": "#5A3527"
+                                      },
+                                      "layout": "vertical",
+                                      "gap": 12,
+                                      "padding": 16,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "BjWkM",
+                                          "name": "cardBTitle",
+                                          "fill": "$text",
+                                          "content": "Account B",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 20,
+                                          "fontWeight": "800"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "M0D6e",
+                                          "name": "cardBUrl",
+                                          "fill": "$muted",
+                                          "content": "app.local/user/b",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal"
+                                        },
+                                        {
+                                          "id": "z7K4FW",
+                                          "type": "ref",
+                                          "ref": "h5mod",
+                                          "name": "cardBBadge",
+                                          "descendants": {
+                                            "bdDhY": {
+                                              "fill": "$accent"
+                                            },
+                                            "OPCBw": {
+                                              "content": "Fresh cache",
+                                              "fill": "$accent"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "M6IPu",
+                                      "name": "Staging tenant session",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "fill": "$surface",
+                                      "cornerRadius": 12,
+                                      "stroke": {
+                                        "thickness": 1,
+                                        "fill": "#5B4A29"
+                                      },
+                                      "layout": "vertical",
+                                      "gap": 12,
+                                      "padding": 16,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "nLt3Z",
+                                          "name": "cardCTitle",
+                                          "fill": "$text",
+                                          "content": "Staging tenant",
+                                          "fontFamily": "$font-sans",
+                                          "fontSize": 20,
+                                          "fontWeight": "800"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "BOI11",
+                                          "name": "cardCUrl",
+                                          "fill": "$muted",
+                                          "content": "tenant.staging.dev",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal"
+                                        },
+                                        {
+                                          "id": "uI605",
+                                          "type": "ref",
+                                          "ref": "h5mod",
+                                          "name": "cardCBadge",
+                                          "descendants": {
+                                            "bdDhY": {
+                                              "fill": "$warning"
+                                            },
+                                            "OPCBw": {
+                                              "content": "Separate session",
+                                              "fill": "$warning"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "hWIC6",
+                                  "name": "Workflow console",
+                                  "width": "fill_container",
+                                  "height": 178,
+                                  "fill": "#0B0D0F",
+                                  "cornerRadius": 12,
+                                  "stroke": {
+                                    "thickness": 1,
+                                    "fill": "$border"
+                                  },
+                                  "layout": "vertical",
+                                  "gap": 10,
+                                  "padding": 16,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "AUIV4",
+                                      "name": "termTitle",
+                                      "fill": "$success",
+                                      "content": "developer loop",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 13,
+                                      "fontWeight": "700"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "wwqxw",
+                                      "name": "termLine1",
+                                      "fill": "$muted",
+                                      "content": "cmd+n+a  -> open clean anonymous window",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 13,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ekOp7",
+                                      "name": "termLine2",
+                                      "fill": "$muted",
+                                      "content": "oauth test -> another account, zero cleanup",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 13,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "k6VqU8",
+                                      "name": "termLine3",
+                                      "fill": "$muted",
+                                      "content": "discard    -> cache and cookies disappear",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 13,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Q5ypv",
+          "name": "Developer workflow strip",
+          "width": "fill_container",
+          "height": 118,
+          "gap": 14,
+          "children": [
+            {
+              "type": "frame",
+              "id": "k6D4X",
+              "name": "Step trigger",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 10,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TQK3f",
+                  "name": "stepOneTitle",
+                  "fill": "$text",
+                  "content": "Trigger shortcut",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "sBrks",
+                  "name": "stepOneDetail",
+                  "fill": "$accent",
+                  "content": "Cmd/Ctrl + N + A",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HdXTJ",
+              "name": "Step fresh state",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 10,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "h3epRZ",
+                  "name": "stepTwoTitle",
+                  "fill": "$text",
+                  "content": "Fresh state opens",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "RrCTf",
+                  "name": "stepTwoDetail",
+                  "fill": "$success",
+                  "content": "No shared cache",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BzLZs",
+              "name": "Step account",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 10,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SLkSd",
+                  "name": "stepThreeTitle",
+                  "fill": "$text",
+                  "content": "Test another account",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "SU6lJ",
+                  "name": "stepThreeDetail",
+                  "fill": "$warning",
+                  "content": "Parallel sessions",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WxIIf",
+              "name": "Step discard",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 10,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kGG7C",
+                  "name": "stepFourTitle",
+                  "fill": "$text",
+                  "content": "Discard",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "TxNED",
+                  "name": "stepFourDetail",
+                  "fill": "$muted",
+                  "content": "No residue left",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "nnbLR",
+      "x": 1520,
+      "y": 0,
+      "name": "Design components",
+      "width": 560,
+      "fill": "#0F1113",
+      "layout": "vertical",
+      "gap": 18,
+      "padding": 22,
+      "children": [
+        {
+          "type": "frame",
+          "id": "iyAX9",
+          "name": "Component/ShortcutKey",
+          "reusable": true,
+          "width": 52,
+          "height": 48,
+          "fill": "$surface-2",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "n9fY86",
+              "name": "keyLabel",
+              "fill": "$text",
+              "content": "⌘",
+              "fontFamily": "$font-mono",
+              "fontSize": 18,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "h5mod",
+          "name": "Component/StateBadge",
+          "reusable": true,
+          "fill": "#13251F",
+          "cornerRadius": 9999,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#2F6654"
+          },
+          "gap": 8,
+          "padding": [
+            7,
+            10
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "bdDhY",
+              "name": "badgeDot",
+              "fill": "$success",
+              "width": 7,
+              "height": 7
+            },
+            {
+              "type": "text",
+              "id": "OPCBw",
+              "name": "badgeLabel",
+              "fill": "$success",
+              "content": "Clean",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "j0GLUy",
+          "name": "Component/FeatureChip",
+          "reusable": true,
+          "fill": "$surface",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 8,
+          "padding": [
+            9,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "N8F1c0",
+              "name": "chipIcon",
+              "width": 16,
+              "height": 16,
+              "iconFontName": "zap",
+              "iconFontFamily": "lucide",
+              "fill": "$accent"
+            },
+            {
+              "type": "text",
+              "id": "TVNmx",
+              "name": "chipLabel",
+              "fill": "$text",
+              "content": "Rust core",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "XzNlp",
+          "name": "Component/ButtonPrimary",
+          "reusable": true,
+          "fill": "$accent",
+          "cornerRadius": 9999,
+          "gap": 10,
+          "padding": [
+            13,
+            18
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "wbXtu",
+              "name": "buttonLabel",
+              "fill": "#180D08",
+              "content": "Download beta",
+              "fontFamily": "$font-sans",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "icon_font",
+              "id": "Kcrzx",
+              "name": "buttonIcon",
+              "width": 16,
+              "height": 16,
+              "iconFontName": "arrow-right",
+              "iconFontFamily": "lucide",
+              "fill": "#180D08"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TwQG8",
+          "name": "Component/ButtonSecondary",
+          "reusable": true,
+          "fill": "#00000000",
+          "cornerRadius": 9999,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 10,
+          "padding": [
+            12,
+            17
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "i7ekk",
+              "name": "buttonLabel",
+              "fill": "$text",
+              "content": "See workflow",
+              "fontFamily": "$font-sans",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "icon_font",
+              "id": "EYB7h",
+              "name": "buttonIcon",
+              "width": 15,
+              "height": 15,
+              "iconFontName": "play",
+              "iconFontFamily": "lucide",
+              "fill": "$text"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "XbpC8",
+          "name": "Component section label",
+          "fill": "$muted",
+          "content": "Browser system components",
+          "fontFamily": "$font-mono",
+          "fontSize": 13,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "HudY1",
+          "name": "Component/IsolatedURLField",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 46,
+          "fill": "#0D0F11",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 10,
+          "padding": [
+            0,
+            14
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "KS7q7",
+              "name": "urlLock",
+              "width": 15,
+              "height": 15,
+              "iconFontName": "lock",
+              "iconFontFamily": "lucide",
+              "fill": "$success"
+            },
+            {
+              "type": "text",
+              "id": "KBp7r",
+              "name": "urlValue",
+              "fill": "$muted",
+              "content": "isolated://session.clean",
+              "fontFamily": "$font-mono",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "id": "f1ofa",
+              "type": "ref",
+              "ref": "h5mod",
+              "name": "urlState",
+              "descendants": {
+                "OPCBw": {
+                  "content": "CLEAN"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UmR47",
+          "name": "Component/ToolbarIconButton",
+          "reusable": true,
+          "width": 44,
+          "height": 44,
+          "fill": "$surface",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "k2jl45",
+              "name": "toolbarIcon",
+              "width": 18,
+              "height": 18,
+              "iconFontName": "terminal",
+              "iconFontFamily": "lucide",
+              "fill": "$text"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "en8OJ",
+          "name": "Component/IsolationToggle",
+          "reusable": true,
+          "width": 96,
+          "height": 42,
+          "fill": "#133427",
+          "cornerRadius": 9999,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#2F6654"
+          },
+          "padding": [
+            0,
+            5
+          ],
+          "justifyContent": "end",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "ovZac",
+              "name": "toggleKnob",
+              "fill": "$success",
+              "width": 32,
+              "height": 32,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000066",
+                "offset": {
+                  "x": 0,
+                  "y": 4
+                },
+                "blur": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZD92d",
+          "name": "Component/SidebarItem",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#14181B",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 10,
+          "padding": [
+            0,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "nzduw",
+              "name": "sidebarIcon",
+              "width": 17,
+              "height": 17,
+              "iconFontName": "panel-left",
+              "iconFontFamily": "lucide",
+              "fill": "$accent"
+            },
+            {
+              "type": "text",
+              "id": "fxh9M",
+              "name": "sidebarLabel",
+              "fill": "$text",
+              "content": "Anonymous sessions",
+              "fontFamily": "$font-sans",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "YhN9a",
+              "name": "sidebarCount",
+              "fill": "$muted",
+              "content": "04",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "zE1fj",
+          "name": "Component/BrowserTab",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 42,
+          "fill": "$surface-2",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 9,
+          "padding": [
+            0,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "AXdZv",
+              "name": "tabDot",
+              "fill": "$success",
+              "width": 8,
+              "height": 8
+            },
+            {
+              "type": "text",
+              "id": "xstvH",
+              "name": "tabTitle",
+              "fill": "$text",
+              "content": "localhost:3000",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "eDlqQ",
+              "name": "tabStatus",
+              "fill": "$muted",
+              "content": "isolated",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "700"
+            },
+            {
+              "type": "icon_font",
+              "id": "CPM1h",
+              "name": "tabClose",
+              "width": 14,
+              "height": 14,
+              "iconFontName": "x",
+              "iconFontFamily": "lucide",
+              "fill": "$muted"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uUqZu",
+          "name": "Component/CommandPaletteItem",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 58,
+          "fill": "#14181B",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 12,
+          "padding": [
+            0,
+            14
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "p3Rtr",
+              "name": "commandIcon",
+              "width": 18,
+              "height": 18,
+              "iconFontName": "command",
+              "iconFontFamily": "lucide",
+              "fill": "$accent"
+            },
+            {
+              "type": "frame",
+              "id": "O0sTED",
+              "name": "commandText",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "F0Xl8",
+                  "name": "commandTitle",
+                  "fill": "$text",
+                  "content": "Open clean anonymous window",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "iXgy3",
+                  "name": "commandHint",
+                  "fill": "$muted",
+                  "content": "Fresh cookies, cache and session",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "M2r722",
+              "name": "commandShortcut",
+              "fill": "$accent",
+              "content": "⌘ N A",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "800"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "erZ2o",
+          "name": "Component/ConsoleMessage",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 40,
+          "fill": "#0B0D0F",
+          "cornerRadius": 6,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 10,
+          "padding": [
+            0,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "L2Fw93",
+              "name": "consoleSeverity",
+              "fill": "$success",
+              "content": "INFO",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "v6b4g",
+              "name": "consoleMessage",
+              "fill": "$muted",
+              "content": "GET /api/users 200",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "cCjtl",
+              "name": "consoleTime",
+              "fill": "$muted",
+              "content": "12ms",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "L8QnZ",
+          "name": "Component/NetworkRequestRow",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 42,
+          "fill": "$surface",
+          "cornerRadius": 6,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 12,
+          "padding": [
+            0,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "PS7pG",
+              "name": "networkMethod",
+              "fill": "$success",
+              "content": "GET",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "dlAmF",
+              "name": "networkPath",
+              "fill": "$text",
+              "content": "/api/search",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "ygXl8",
+              "name": "networkStatus",
+              "fill": "$muted",
+              "content": "200 · 18ms",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Xrotu",
+          "name": "Component/DevServerCard",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 138,
+          "fill": "$surface",
+          "cornerRadius": 12,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "gap": 14,
+          "padding": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "hoL7o",
+              "name": "devTop",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CMhTb",
+                  "name": "devInfo",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rK8TI",
+                      "name": "devTitle",
+                      "fill": "$text",
+                      "content": "Next.js App",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OXThX",
+                      "name": "devUrl",
+                      "fill": "$muted",
+                      "content": "localhost:3000",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "id": "iSgYX",
+                  "type": "ref",
+                  "ref": "h5mod",
+                  "name": "devBadge",
+                  "descendants": {
+                    "OPCBw": {
+                      "content": "RUNNING"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "A8srwp",
+              "name": "devFooter",
+              "width": "fill_container",
+              "gap": 10,
+              "children": [
+                {
+                  "id": "uAhuP",
+                  "type": "ref",
+                  "ref": "TwQG8",
+                  "name": "devOpen",
+                  "descendants": {
+                    "i7ekk": {
+                      "content": "Open"
+                    },
+                    "EYB7h": {
+                      "iconFontName": "external-link"
+                    }
+                  }
+                },
+                {
+                  "id": "fkX1I",
+                  "type": "ref",
+                  "ref": "TwQG8",
+                  "name": "devInspect",
+                  "descendants": {
+                    "i7ekk": {
+                      "content": "Inspect"
+                    },
+                    "EYB7h": {
+                      "iconFontName": "search"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "appRS",
+          "name": "Component/WorkflowStep",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 84,
+          "fill": "$surface",
+          "cornerRadius": 10,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 12,
+          "padding": 14,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "i4Cac",
+              "name": "stepIndex",
+              "width": 34,
+              "height": 34,
+              "fill": "#13251F",
+              "cornerRadius": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Eao1q",
+                  "name": "stepNumber",
+                  "fill": "$success",
+                  "content": "01",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PHu0D",
+              "name": "stepText",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ofW6c",
+                  "name": "stepTitle",
+                  "fill": "$text",
+                  "content": "Inspect DOM",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "CE6H4",
+                  "name": "stepDetail",
+                  "fill": "$muted",
+                  "content": "Reading page structure",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UMUsR",
+          "name": "Component/MetricCard",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 104,
+          "fill": "$surface",
+          "cornerRadius": 10,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "NMbuS",
+              "name": "metricValue",
+              "fill": "$accent",
+              "content": "04",
+              "fontFamily": "$font-mono",
+              "fontSize": 30,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "H5Hsr",
+              "name": "metricLabel",
+              "fill": "$muted",
+              "content": "isolated sessions",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "D3M08",
+          "name": "Component/CommandPalette",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 220,
+          "fill": "#0B0D0F",
+          "cornerRadius": 14,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000080",
+            "offset": {
+              "x": 0,
+              "y": 18
+            },
+            "blur": 36
+          },
+          "layout": "vertical",
+          "gap": 10,
+          "padding": 14,
+          "children": [
+            {
+              "type": "frame",
+              "id": "W3GglI",
+              "name": "paletteHeader",
+              "width": "fill_container",
+              "height": 42,
+              "fill": "$surface",
+              "cornerRadius": 8,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "gap": 10,
+              "padding": [
+                0,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "QEOeg",
+                  "name": "paletteIcon",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "$accent"
+                },
+                {
+                  "type": "text",
+                  "id": "qSBTq",
+                  "name": "paletteQuery",
+                  "fill": "$muted",
+                  "content": "Run a command...",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "id": "goeh8",
+              "type": "ref",
+              "ref": "uUqZu",
+              "name": "paletteItemOne"
+            },
+            {
+              "id": "BIESM",
+              "type": "ref",
+              "ref": "uUqZu",
+              "name": "paletteItemTwo",
+              "descendants": {
+                "p3Rtr": {
+                  "iconFontName": "terminal",
+                  "fill": "$success"
+                },
+                "F0Xl8": {
+                  "content": "Open DevTools"
+                },
+                "iXgy3": {
+                  "content": "Inspect the active isolated window"
+                },
+                "M2r722": {
+                  "content": "⌘ ⇧ I",
+                  "fill": "$success"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jZi5D",
+          "name": "Component/InspectorPanel",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 238,
+          "fill": "$surface",
+          "cornerRadius": 12,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 14,
+          "children": [
+            {
+              "type": "frame",
+              "id": "gkmKz",
+              "name": "inspectorTop",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "W2CAY",
+                  "name": "inspectorTitle",
+                  "fill": "$text",
+                  "content": "Inspector",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                },
+                {
+                  "id": "YRcTm",
+                  "type": "ref",
+                  "ref": "h5mod",
+                  "name": "inspectorBadge",
+                  "descendants": {
+                    "OPCBw": {
+                      "content": "ACTIVE"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PWRl7",
+              "name": "inspectorTabs",
+              "width": "fill_container",
+              "height": 36,
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "J9CHO",
+                  "name": "tabElements",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tkcbH",
+                      "name": "tabElementsText",
+                      "fill": "$text",
+                      "content": "Elements",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H9NI3",
+                  "name": "tabStyles",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#111416",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iGMgV",
+                      "name": "tabStylesText",
+                      "fill": "$muted",
+                      "content": "Styles",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tgIDP",
+                  "name": "tabConsole",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#111416",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "w52RK",
+                      "name": "tabConsoleText",
+                      "fill": "$muted",
+                      "content": "Console",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "800"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vKxur",
+              "name": "inspectorContent",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#0D0F11",
+              "cornerRadius": 8,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RgxH5",
+                  "name": "nodeLine",
+                  "fill": "$success",
+                  "content": "<button data-session=\"clean\">",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "TMQjY",
+                  "name": "styleLine",
+                  "fill": "$muted",
+                  "content": "cache-policy: isolated;",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "id": "kw0R3",
+                  "type": "ref",
+                  "ref": "erZ2o",
+                  "name": "consolePreview",
+                  "descendants": {
+                    "v6b4g": {
+                      "content": "session sandbox attached"
+                    },
+                    "cCjtl": {
+                      "content": "now"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Q1KB4y",
+          "name": "Component/ErrorCallout",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 108,
+          "fill": "#251612",
+          "cornerRadius": 10,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#673727"
+          },
+          "gap": 12,
+          "padding": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "KrBLh",
+              "name": "errorIcon",
+              "width": 20,
+              "height": 20,
+              "iconFontName": "triangle-alert",
+              "iconFontFamily": "lucide",
+              "fill": "$accent"
+            },
+            {
+              "type": "frame",
+              "id": "MxXYR",
+              "name": "errorText",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "N6mrd6",
+                  "name": "errorTitle",
+                  "fill": "$text",
+                  "content": "Build failed",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "e0LkK",
+                  "name": "errorMessage",
+                  "fill": "$muted",
+                  "content": "Open logs or launch a clean session to reproduce.",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Q6feA",
+          "name": "Component/TestResultPill",
+          "reusable": true,
+          "fill": "#13251F",
+          "cornerRadius": 9999,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#2F6654"
+          },
+          "gap": 7,
+          "padding": [
+            7,
+            10
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "tDarc",
+              "name": "testIcon",
+              "width": 14,
+              "height": 14,
+              "iconFontName": "check",
+              "iconFontFamily": "lucide",
+              "fill": "$success"
+            },
+            {
+              "type": "text",
+              "id": "F1z2Y9",
+              "name": "testLabel",
+              "fill": "$success",
+              "content": "12 passed",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "800"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "izTzs",
+          "name": "Component/EnvironmentBadge",
+          "reusable": true,
+          "fill": "#171B1E",
+          "cornerRadius": 9999,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 7,
+          "padding": [
+            7,
+            10
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "Y9M9C",
+              "name": "envDot",
+              "fill": "$warning",
+              "width": 7,
+              "height": 7
+            },
+            {
+              "type": "text",
+              "id": "s8qmw2",
+              "name": "envLabel",
+              "fill": "$warning",
+              "content": "Preview",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "800"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "emilU",
+          "name": "Component/FileReference",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 44,
+          "fill": "#0D0F11",
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 10,
+          "padding": [
+            0,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "gHCkR",
+              "name": "fileIcon",
+              "width": 16,
+              "height": 16,
+              "iconFontName": "file-code",
+              "iconFontFamily": "lucide",
+              "fill": "$success"
+            },
+            {
+              "type": "text",
+              "id": "c0BZac",
+              "name": "filePath",
+              "fill": "$text",
+              "content": "app/page.tsx",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "kADrH",
+              "name": "fileLine",
+              "fill": "$muted",
+              "content": ":42",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "BM9pA",
+          "name": "Component/ViewportToggle",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 46,
+          "fill": "#0D0F11",
+          "cornerRadius": 10,
+          "stroke": {
+            "thickness": 1,
+            "fill": "$border"
+          },
+          "gap": 6,
+          "padding": 5,
+          "children": [
+            {
+              "type": "frame",
+              "id": "muNpD",
+              "name": "viewportDesktop",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface-2",
+              "cornerRadius": 7,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BgW1E",
+                  "name": "viewportDesktopText",
+                  "fill": "$text",
+                  "content": "Desktop",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oyHSs",
+              "name": "viewportTablet",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "cornerRadius": 7,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "N9NJPu",
+                  "name": "viewportTabletText",
+                  "fill": "$muted",
+                  "content": "Tablet",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wePqM",
+              "name": "viewportMobile",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "cornerRadius": 7,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MdBL6",
+                  "name": "viewportMobileText",
+                  "fill": "$muted",
+                  "content": "Mobile",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hqKBH",
+          "name": "Component/RunTaskButton",
+          "reusable": true,
+          "fill": "$success",
+          "cornerRadius": 9999,
+          "gap": 10,
+          "padding": [
+            13,
+            18
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "RJWPy",
+              "name": "runIcon",
+              "width": 16,
+              "height": 16,
+              "iconFontName": "play",
+              "iconFontFamily": "lucide",
+              "fill": "#06110D"
+            },
+            {
+              "type": "text",
+              "id": "Bd0rk",
+              "name": "runLabel",
+              "fill": "#06110D",
+              "content": "Run check",
+              "fontFamily": "$font-sans",
+              "fontSize": 14,
+              "fontWeight": "800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "S0HGC",
+      "x": 0,
+      "y": 2232,
+      "name": "DevBrowser Landing V2 - Mission Control",
+      "clip": true,
+      "width": 1440,
+      "height": 1024,
+      "fill": "$bg",
+      "layout": "vertical",
+      "gap": 18,
+      "padding": [
+        28,
+        36,
+        32,
+        36
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "kPY6h",
+          "name": "Mission topbar",
+          "width": "fill_container",
+          "height": 58,
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "h85aWy",
+              "name": "Brand block",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JyFV6",
+                  "name": "Command mark",
+                  "width": 34,
+                  "height": 34,
+                  "fill": "$accent",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Rja64",
+                      "name": "logoText",
+                      "fill": "#160B06",
+                      "content": "DB",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 13,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sDQCp",
+                  "name": "Brand text",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Mliph",
+                      "name": "brandName",
+                      "fill": "$text",
+                      "content": "DevBrowser",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 17,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "t4T3Ef",
+                      "name": "brandSub",
+                      "fill": "$muted",
+                      "content": "mission control for clean dev states",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 11,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OFg2u",
+              "name": "Top actions",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "GQX5U",
+                  "type": "ref",
+                  "ref": "izTzs",
+                  "name": "topEnv",
+                  "descendants": {
+                    "Y9M9C": {
+                      "fill": "$success"
+                    },
+                    "s8qmw2": {
+                      "content": "Local",
+                      "fill": "$success"
+                    }
+                  }
+                },
+                {
+                  "id": "B5ruzk",
+                  "type": "ref",
+                  "ref": "en8OJ",
+                  "name": "topToggle"
+                },
+                {
+                  "id": "VgSV8",
+                  "type": "ref",
+                  "ref": "hqKBH",
+                  "name": "topRun",
+                  "descendants": {
+                    "RJWPy": {
+                      "iconFontName": "arrow-down"
+                    },
+                    "Bd0rk": {
+                      "content": "Download beta"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Z4fx7m",
+          "name": "Mission control workspace",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 18,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Kqnsk",
+              "name": "Session rail",
+              "width": 264,
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 14,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 16,
+              "children": [
+                {
+                  "id": "LHims",
+                  "type": "ref",
+                  "ref": "h5mod",
+                  "name": "railLabel",
+                  "descendants": {
+                    "bdDhY": {
+                      "fill": "$accent"
+                    },
+                    "OPCBw": {
+                      "content": "AIRLOCKED SESSIONS"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jsKaJ",
+                  "name": "railHeadline",
+                  "fill": "$text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Anonymous windows, clean every time.",
+                  "lineHeight": 1.02,
+                  "fontFamily": "$font-sans",
+                  "fontSize": 38,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "fkhzp",
+                  "name": "railBody",
+                  "fill": "$muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "A Rust developer browser for launching isolated, no-cache sessions with a single shortcut.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "q0wrl",
+                  "name": "Shortcut airlock control",
+                  "width": "fill_container",
+                  "fill": "#0D0F11",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xlmOF",
+                      "name": "shortcutTitle",
+                      "fill": "$text",
+                      "content": "Spawn clean window",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X5Fcpk",
+                      "name": "shortcutKeys",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "L0xTVM",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "name": "cmdKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "⌘"
+                            }
+                          }
+                        },
+                        {
+                          "id": "tTmYX",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "width": 68,
+                          "name": "ctrlKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "Ctrl"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "u9EUH",
+                          "name": "plusA",
+                          "fill": "$muted",
+                          "content": "+",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 16,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "id": "f2cUQf",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "name": "nKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "N"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "TJ2wB",
+                          "name": "plusB",
+                          "fill": "$muted",
+                          "content": "+",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 16,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "id": "G3XmqL",
+                          "type": "ref",
+                          "ref": "iyAX9",
+                          "name": "aKey",
+                          "descendants": {
+                            "n9fY86": {
+                              "content": "A"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "G1LrP",
+                  "type": "ref",
+                  "ref": "XzNlp",
+                  "name": "railCta",
+                  "descendants": {
+                    "wbXtu": {
+                      "content": "Download DevBrowser"
+                    },
+                    "Kcrzx": {
+                      "iconFontName": "arrow-down"
+                    }
+                  }
+                },
+                {
+                  "id": "Ofs14",
+                  "type": "ref",
+                  "ref": "TwQG8",
+                  "name": "railSecondary",
+                  "descendants": {
+                    "i7ekk": {
+                      "content": "View components"
+                    },
+                    "EYB7h": {
+                      "iconFontName": "box"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "bXjTn",
+                  "name": "sessionsLabel",
+                  "fill": "$muted",
+                  "content": "ACTIVE TEST STATES",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 11,
+                  "fontWeight": "800"
+                },
+                {
+                  "id": "rpXqh",
+                  "type": "ref",
+                  "ref": "ZD92d",
+                  "name": "railItemOne",
+                  "descendants": {
+                    "fxh9M": {
+                      "content": "OAuth sandbox"
+                    },
+                    "YhN9a": {
+                      "content": "01"
+                    }
+                  }
+                },
+                {
+                  "id": "A8kvwb",
+                  "type": "ref",
+                  "ref": "ZD92d",
+                  "name": "railItemTwo",
+                  "descendants": {
+                    "nzduw": {
+                      "iconFontName": "shield",
+                      "fill": "$success"
+                    },
+                    "fxh9M": {
+                      "content": "Clean checkout"
+                    },
+                    "YhN9a": {
+                      "content": "02"
+                    }
+                  }
+                },
+                {
+                  "id": "K0VIC7",
+                  "type": "ref",
+                  "ref": "ZD92d",
+                  "name": "railItemThree",
+                  "descendants": {
+                    "nzduw": {
+                      "iconFontName": "database",
+                      "fill": "$warning"
+                    },
+                    "fxh9M": {
+                      "content": "Staging tenant"
+                    },
+                    "YhN9a": {
+                      "content": "03"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "n5UFwT",
+              "name": "Command cockpit",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CsodS",
+                  "name": "Cockpit header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iIq8D",
+                      "name": "centerTitle",
+                      "fill": "$text",
+                      "content": "Disposable session control",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 24,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "V18D6",
+                      "name": "centerBadgeRow",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "MJ30v",
+                          "type": "ref",
+                          "ref": "h5mod",
+                          "name": "centerBadgeOne",
+                          "descendants": {
+                            "OPCBw": {
+                              "content": "NO CACHE"
+                            }
+                          }
+                        },
+                        {
+                          "id": "nHier",
+                          "type": "ref",
+                          "ref": "h5mod",
+                          "name": "centerBadgeTwo",
+                          "descendants": {
+                            "bdDhY": {
+                              "fill": "$accent"
+                            },
+                            "OPCBw": {
+                              "content": "ANONYMOUS",
+                              "fill": "$accent"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "M5g9S",
+                  "name": "Foreground command deck",
+                  "width": "fill_container",
+                  "height": 246,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "mOMJG",
+                      "type": "ref",
+                      "ref": "D3M08",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "name": "paletteInstance",
+                      "descendants": {
+                        "qSBTq": {
+                          "content": "new anonymous no-cache window"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LwmiW",
+                      "name": "Session metrics",
+                      "width": 188,
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "BhJRU",
+                          "type": "ref",
+                          "ref": "UMUsR",
+                          "height": "fill_container",
+                          "name": "metricOne",
+                          "descendants": {
+                            "NMbuS": {
+                              "content": "0ms"
+                            },
+                            "H5Hsr": {
+                              "content": "shared cache"
+                            }
+                          }
+                        },
+                        {
+                          "id": "HZbW2",
+                          "type": "ref",
+                          "ref": "UMUsR",
+                          "height": "fill_container",
+                          "name": "metricTwo",
+                          "descendants": {
+                            "NMbuS": {
+                              "content": "04",
+                              "fill": "$success"
+                            },
+                            "H5Hsr": {
+                              "content": "active airlocks"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jD3BA",
+                  "name": "Airlocked browser shell",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000099",
+                    "offset": {
+                      "x": 0,
+                      "y": 20
+                    },
+                    "blur": 44
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "h4SHja",
+                      "name": "Browser control bar",
+                      "width": "fill_container",
+                      "height": 62,
+                      "fill": "#15191C",
+                      "stroke": {
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$border"
+                      },
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "dke2l",
+                          "type": "ref",
+                          "ref": "UmR47",
+                          "name": "backBtn",
+                          "descendants": {
+                            "k2jl45": {
+                              "iconFontName": "arrow-left"
+                            }
+                          }
+                        },
+                        {
+                          "id": "P2cVDm",
+                          "type": "ref",
+                          "ref": "UmR47",
+                          "name": "forwardBtn",
+                          "descendants": {
+                            "k2jl45": {
+                              "iconFontName": "arrow-right"
+                            }
+                          }
+                        },
+                        {
+                          "id": "hZmY7",
+                          "type": "ref",
+                          "ref": "HudY1",
+                          "width": "fill_container",
+                          "name": "address",
+                          "descendants": {
+                            "KBp7r": {
+                              "content": "isolated://oauth-sandbox/session-04"
+                            },
+                            "f1ofa/OPCBw": {
+                              "content": "ISOLATED"
+                            }
+                          }
+                        },
+                        {
+                          "id": "Kh1C2",
+                          "type": "ref",
+                          "ref": "UmR47",
+                          "name": "newWindowBtn",
+                          "descendants": {
+                            "k2jl45": {
+                              "iconFontName": "plus",
+                              "fill": "$accent"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Kkwo1",
+                      "name": "Airlock tabs",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "#111416",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "id": "jpurE",
+                          "type": "ref",
+                          "ref": "zE1fj",
+                          "name": "tabOAuth",
+                          "descendants": {
+                            "xstvH": {
+                              "content": "OAuth sandbox"
+                            },
+                            "eDlqQ": {
+                              "content": "clean"
+                            }
+                          }
+                        },
+                        {
+                          "id": "TTIsK",
+                          "type": "ref",
+                          "ref": "zE1fj",
+                          "name": "tabCheckout",
+                          "descendants": {
+                            "AXdZv": {
+                              "fill": "$accent"
+                            },
+                            "xstvH": {
+                              "content": "Clean checkout"
+                            },
+                            "eDlqQ": {
+                              "content": "anon"
+                            }
+                          }
+                        },
+                        {
+                          "id": "mSGg2",
+                          "type": "ref",
+                          "ref": "zE1fj",
+                          "name": "tabTenant",
+                          "descendants": {
+                            "AXdZv": {
+                              "fill": "$warning"
+                            },
+                            "xstvH": {
+                              "content": "Tenant staging"
+                            },
+                            "eDlqQ": {
+                              "content": "isolated"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M2qVT",
+                      "name": "Airlock isolation model",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#0F1214",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fjZ1Z",
+                          "name": "Model header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "e27O9y",
+                              "name": "modelTitle",
+                              "fill": "$text",
+                              "content": "Built around disposable session boundaries.",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "800"
+                            },
+                            {
+                              "id": "GgsC9",
+                              "type": "ref",
+                              "ref": "Q6feA",
+                              "name": "modelStatus",
+                              "descendants": {
+                                "F1z2Y9": {
+                                  "content": "all sessions sealed"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n0twxT",
+                          "name": "Session chambers",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "XdhTy",
+                              "name": "Chamber cache",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#14181B",
+                              "cornerRadius": 12,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#315C4D"
+                              },
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "EydyJ",
+                                  "name": "chamberOneTitle",
+                                  "fill": "$success",
+                                  "content": "cache: empty",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 14,
+                                  "fontWeight": "800"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "OdC9Z",
+                                  "name": "chamberOneBody",
+                                  "fill": "$muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "No inherited assets or stale responses from previous tests.",
+                                  "lineHeight": 1.35,
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "id": "hV3iG",
+                                  "type": "ref",
+                                  "ref": "L8QnZ",
+                                  "name": "chamberOneRef",
+                                  "descendants": {
+                                    "PS7pG": {
+                                      "content": "GET"
+                                    },
+                                    "dlAmF": {
+                                      "content": "/api/auth"
+                                    },
+                                    "ygXl8": {
+                                      "content": "200 · fresh"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Q4gzUw",
+                              "name": "Chamber cookies",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#14181B",
+                              "cornerRadius": 12,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#5A3527"
+                              },
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "c9Bn3",
+                                  "name": "chamberTwoTitle",
+                                  "fill": "$accent",
+                                  "content": "cookies: none",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 14,
+                                  "fontWeight": "800"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "c1v90p",
+                                  "name": "chamberTwoBody",
+                                  "fill": "$muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Account B starts without Account A leaking through state.",
+                                  "lineHeight": 1.35,
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "id": "ESOIU",
+                                  "type": "ref",
+                                  "ref": "erZ2o",
+                                  "name": "chamberTwoRef",
+                                  "descendants": {
+                                    "L2Fw93": {
+                                      "content": "AUTH",
+                                      "fill": "$accent"
+                                    },
+                                    "v6b4g": {
+                                      "content": "new login boundary"
+                                    },
+                                    "cCjtl": {
+                                      "content": "0ms"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mVIji",
+                              "name": "Chamber storage",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#14181B",
+                              "cornerRadius": 12,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#5B4A29"
+                              },
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Yvbvq",
+                                  "name": "chamberThreeTitle",
+                                  "fill": "$warning",
+                                  "content": "storage: scoped",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 14,
+                                  "fontWeight": "800"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "a1NzYJ",
+                                  "name": "chamberThreeBody",
+                                  "fill": "$muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Local data belongs to the disposable window and vanishes on discard.",
+                                  "lineHeight": 1.35,
+                                  "fontFamily": "$font-sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "id": "Xamcj",
+                                  "type": "ref",
+                                  "ref": "emilU",
+                                  "name": "chamberThreeRef",
+                                  "descendants": {
+                                    "c0BZac": {
+                                      "content": "profile/session.rs"
+                                    },
+                                    "kADrH": {
+                                      "content": ":118"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z3bIQ",
+              "name": "Live inspector column",
+              "width": 330,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "cLdid",
+                  "name": "liveLabel",
+                  "fill": "$muted",
+                  "content": "LIVE TELEMETRY",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 11,
+                  "fontWeight": "800"
+                },
+                {
+                  "id": "i5LCM",
+                  "type": "ref",
+                  "ref": "jZi5D",
+                  "height": 250,
+                  "name": "inspectorPanel",
+                  "descendants": {
+                    "W2CAY": {
+                      "content": "Session Inspector"
+                    },
+                    "RgxH5": {
+                      "content": "window.anonymous = true"
+                    },
+                    "TMQjY": {
+                      "content": "cache.shared = false"
+                    }
+                  }
+                },
+                {
+                  "id": "ILCdM",
+                  "type": "ref",
+                  "ref": "Xrotu",
+                  "height": 142,
+                  "name": "devServer",
+                  "descendants": {
+                    "rK8TI": {
+                      "content": "Auth sandbox"
+                    },
+                    "OXThX": {
+                      "content": "localhost:5173"
+                    },
+                    "iSgYX/OPCBw": {
+                      "content": "LOCAL"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "fIVPi",
+                  "name": "Request monitor",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M4OGzS",
+                      "name": "requestTitle",
+                      "fill": "$text",
+                      "content": "Network boundary",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 15,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "id": "z8s3CJ",
+                      "type": "ref",
+                      "ref": "L8QnZ",
+                      "name": "requestOne",
+                      "descendants": {
+                        "PS7pG": {
+                          "content": "POST",
+                          "fill": "$accent"
+                        },
+                        "dlAmF": {
+                          "content": "/oauth/token"
+                        },
+                        "ygXl8": {
+                          "content": "201 · isolated"
+                        }
+                      }
+                    },
+                    {
+                      "id": "G3l8p",
+                      "type": "ref",
+                      "ref": "L8QnZ",
+                      "name": "requestTwo",
+                      "descendants": {
+                        "PS7pG": {
+                          "content": "GET"
+                        },
+                        "dlAmF": {
+                          "content": "/me"
+                        },
+                        "ygXl8": {
+                          "content": "200 · clean"
+                        }
+                      }
+                    },
+                    {
+                      "id": "QK8K9",
+                      "type": "ref",
+                      "ref": "L8QnZ",
+                      "name": "requestThree",
+                      "descendants": {
+                        "PS7pG": {
+                          "content": "DEL",
+                          "fill": "$warning"
+                        },
+                        "dlAmF": {
+                          "content": "/session/cache"
+                        },
+                        "ygXl8": {
+                          "content": "204 · discard"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "uGKeu",
+                  "name": "Workflow stack",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "xNOoe",
+                      "type": "ref",
+                      "ref": "appRS",
+                      "name": "stepOne",
+                      "height": 66,
+                      "descendants": {
+                        "Eao1q": {
+                          "content": "01"
+                        },
+                        "ofW6c": {
+                          "content": "Trigger shortcut"
+                        },
+                        "CE6H4": {
+                          "content": "Cmd/Ctrl + N + A"
+                        }
+                      }
+                    },
+                    {
+                      "id": "vZWMN",
+                      "type": "ref",
+                      "ref": "appRS",
+                      "name": "stepTwo",
+                      "height": 66,
+                      "descendants": {
+                        "Eao1q": {
+                          "content": "02"
+                        },
+                        "ofW6c": {
+                          "content": "Open sealed window"
+                        },
+                        "CE6H4": {
+                          "content": "New cache, cookies, storage"
+                        }
+                      }
+                    },
+                    {
+                      "id": "f4D53",
+                      "type": "ref",
+                      "ref": "appRS",
+                      "name": "stepThree",
+                      "height": 66,
+                      "descendants": {
+                        "Eao1q": {
+                          "content": "03"
+                        },
+                        "ofW6c": {
+                          "content": "Discard boundary"
+                        },
+                        "CE6H4": {
+                          "content": "No cleanup ceremony"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent": {
+      "type": "color",
+      "value": "#F26B38"
+    },
+    "bg": {
+      "type": "color",
+      "value": "#101214"
+    },
+    "border": {
+      "type": "color",
+      "value": "#2A3034"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "JetBrains Mono"
+    },
+    "font-sans": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "muted": {
+      "type": "color",
+      "value": "#9EA4A8"
+    },
+    "success": {
+      "type": "color",
+      "value": "#42D6A4"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#181C1F"
+    },
+    "surface-2": {
+      "type": "color",
+      "value": "#20262A"
+    },
+    "text": {
+      "type": "color",
+      "value": "#F4F1EA"
+    },
+    "warning": {
+      "type": "color",
+      "value": "#F4B860"
+    }
+  }
+}
