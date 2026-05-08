@@ -1,7 +1,11 @@
 #!/usr/bin/env sh
 set -eu
 
-cargo_bin="${CARGO_BIN:-$HOME/.cargo/bin/cargo}"
+cargo_bin="${CARGO_BIN:-$(command -v cargo || true)}"
+if [ -z "$cargo_bin" ]; then
+  echo "error: cargo not found. Install Rust from https://rustup.rs, then run this script again." >&2
+  exit 1
+fi
 app_name="DevBrowserPoC"
 bundle_root="target/cef-bundle"
 app_path="$bundle_root/$app_name.app"
@@ -96,4 +100,3 @@ PLIST
 done
 
 echo "$app_path"
-
